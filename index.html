@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherPulse — Weather Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <span class="logo">🌤️ <b>Weather<span class="accent">Pulse</span></b></span>
+            <div class="search-bar">
+                <input type="text" id="city-input" class="input" placeholder="Search city..." value="London">
+                <button class="btn btn-primary" onclick="fetchWeather()">Search</button>
+            </div>
+            <button class="btn btn-sm" onclick="toggleUnit()"><span id="unit-label">°C</span></button>
+        </header>
+        <main id="dashboard" class="dashboard">
+            <div class="loading" id="loading">Enter a city name to get weather</div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
